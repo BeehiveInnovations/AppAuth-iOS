@@ -23,10 +23,10 @@ import PackageDescription
 let package = Package(
     name: "AppAuth",
     platforms: [
-        .macOS(.v10_12),
-        .iOS(.v9),
-        .tvOS(.v9),
-        .watchOS(.v2)
+        .macOS("12.0"),
+        .iOS("15.0"),
+        .tvOS("15.0"),
+        .watchOS("9.0")
     ],
     products: [
         .library(
